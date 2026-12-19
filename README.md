@@ -3,10 +3,10 @@
 هذا مستودع عام مخصص لملفات APK فقط، منفصل عن مستودع الشيفرة الخاص.
 
 - التطبيق: فرسان المعرفة الإسلامية
-- أحدث إصدار: v1.3.0 (versionCode 4)
+- أحدث إصدار: v1.6.1 (versionCode 8)
 - ملف التحميل: `FORSAN_ALMAARIFA_ISLAMIA.apk`
-- الحجم: 69,433,892 بايت
-- SHA256: `81299D5CC9DCC8E3FB15D46A7D0764A516132208D5674DF9DD6788807AC883DE`
+- الحجم: 71.4 MB
+- SHA256: `659570EA18F333F798400A0A97229857D4B619A15FEA5E0AB0B9571207721463`
 - شهادة التوقيع SHA-256: `d8dbaecde656e1826e78a63b6dac5b46bda6ffcdfa062aca619e1cfd6a1cba54`
 - التوقيع: مفتاح إصدار مخصص (RSA 4096)، وليس مفتاح التطوير.
 
@@ -15,7 +15,7 @@
 افتح صفحة الإصدارات: https://github.com/lfhale15-sys/FORSAN-ALMAARIFA-RELEASES/releases
 
 أو حمّل مباشرة:
-https://github.com/lfhale15-sys/FORSAN-ALMAARIFA-RELEASES/releases/download/v1.3.0/FORSAN_ALMAARIFA_ISLAMIA.apk
+https://github.com/lfhale15-sys/FORSAN-ALMAARIFA-RELEASES/releases/download/v1.6.1/FORSAN_ALMAARIFA_ISLAMIA.apk
 
 ## التحقق قبل التثبيت
 
